@@ -149,7 +149,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-growflow-low-latency-computational-fluid-dynamics-at-the-edge-for-real-time-digital-agriculture",
+        },{id: "post-supercomputing-26-experience-presenting-hpc-site-profiles-in-chicago",
+        
+          title: "Supercomputing 26 Experience: Presenting HPC Site Profiles in Chicago",
+        
+        description: "In November, Saiful attended Supercomputing 26 in Chicago to present his new research on evidence-backed HPC site profiles and agentic discovery.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/sc26-experience/";
+          
+        },
+      },{id: "post-growflow-low-latency-computational-fluid-dynamics-at-the-edge-for-real-time-digital-agriculture",
         
           title: "GROWFLOW: Low-Latency Computational Fluid Dynamics at the Edge for Real-Time Digital Agriculture",
         
