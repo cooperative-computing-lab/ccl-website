@@ -149,7 +149,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-supercomputing-26-experience-presenting-hpc-site-profiles-in-chicago",
+        },{id: "post-congratulations-to-barry-sly-delgado-on-passing-his-doctoral-defense",
+        
+          title: "Congratulations to Barry Sly-Delgado on Passing His Doctoral Defense",
+        
+        description: "Barry Sly-Delgado successfully defended his Ph.D. dissertation in December 2026, advancing data management and movement across the scientific workflow management stack.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/congratulations-to-barry-on-passing-his-doctoral-defense/";
+          
+        },
+      },{id: "post-supercomputing-26-experience-presenting-hpc-site-profiles-in-chicago",
         
           title: "Supercomputing 26 Experience: Presenting HPC Site Profiles in Chicago",
         
