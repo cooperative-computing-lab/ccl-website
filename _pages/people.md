@@ -63,6 +63,7 @@ team_photos:
 
 ## Ph.D. Graduates
 
+- Dr. Barry Sly-Delgado, Ph.D 2026
 - Dr. Thanh Son Phung, Ph.D. 2026 — Software Engineer at Google
 - Dr. Tim Shaffer, Ph.D. 2022 — Engineer at Seagate
 - Dr. Nathaniel Kremer-Herman, Ph.D. 2021 — Faculty at Hanover College
@@ -82,7 +83,7 @@ team_photos:
 - Dr. Kyle Wheeler, Ph.D. 2009 — Researcher at Sandia National Labs
 - LTC Dr. Jeffrey Hemmes, USAF, Ph.D. 2009 — Faculty at the Air Force Institute of Technology
 
-## Past Undergraduates
+## Past B.S and M.S Students
 
 - Alan Malta Rodrigues (M.S. 2026) - Developed Monte Carlo and data reprocessing experiments with WMCore and CMS.
 - Ian Setia - Implemented a persistent cache for the Coffea preprocessor to eliminate redundant recomputation.
