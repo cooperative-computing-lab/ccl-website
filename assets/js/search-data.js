@@ -149,7 +149,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-congratulations-to-barry-sly-delgado-on-passing-his-doctoral-defense",
+        },{id: "post-interactive-learning-for-distributed-workflows-exploring-taskvine-with-a-public-gemini-notebook",
+        
+          title: "Interactive Learning for Distributed Workflows: Exploring TaskVine with a Public Gemini Notebook",
+        
+        description: "Lab member Jin Zhou compiled official documentation, tutorials, course slides, and research papers into a public Gemini Notebook to help new users get started with TaskVine.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/taskvine-notebook/";
+          
+        },
+      },{id: "post-congratulations-to-barry-sly-delgado-on-passing-his-doctoral-defense",
         
           title: "Congratulations to Barry Sly-Delgado on Passing His Doctoral Defense",
         
